@@ -42,6 +42,17 @@
     font-size: 1.1rem; font-weight: 600; margin-bottom: 24px; letter-spacing: 0.02em;
     text-shadow: 0 2px 8px rgba(0,0,0,0.6);
   }
+  #gate-comprar {
+    display: block;
+    width: 100%; max-width: 280px;
+    font-size: 1rem; font-weight: 700; padding: 14px;
+    border-radius: 10px; border: none;
+    background: #25D366; color: #fff;
+    text-decoration: none;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.35);
+  }
+  #gate-comprar:active { background: #1fb959; }
   #gate input {
     width: 100%; max-width: 280px;
     font-size: 1.4rem; letter-spacing: 0.15em; text-align: center;
@@ -107,8 +118,9 @@
 
   <div id="gate">
     <h1>Introduz o código de acesso</h1>
+    <a id="gate-comprar" href="https://wa.me/351920465735?text=Ol%C3%A1!%20Gostaria%20de%20Adquirir%20o%20Livro" target="_blank" rel="noopener">Comprar o Livro</a>
     <input id="codigo-input" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" maxlength="12" placeholder="CÓDIGO">
-    <button id="codigo-botao">Entrar</button>
+    <button id="codigo-botao">Validar Código</button>
     <div id="gate-erro"></div>
   </div>
 
